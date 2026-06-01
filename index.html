@@ -1,0 +1,953 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Welcome to Pearl & Teal Dental Clinic. Discover premium dental care, cosmetic dentistry, and orthodontics. Book your appointment online today with our elite dental specialists.">
+    <title>Pearl & Teal | Premium Dental Clinic & Implant Center</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Sticky Navbar -->
+    <header class="navbar-container" id="main-header">
+        <div class="navbar-wrapper">
+            <a href="#home" class="logo-area" id="clinic-logo">
+                <div class="logo-icon">
+                    <svg viewBox="0 0 100 100" width="40" height="40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M50 5C38 5 28 15 28 27C28 41 38 48 44 58C47 63 47 70 44 75C41 80 35 84 25 84C21 84 18 87 18 91C18 95 21 98 25 98C42 98 52 88 56 79C58 74 58 68 56 63C53 58 48 53 45 47C42 42 38 37 38 27C38 20 43 15 50 15C57 15 62 20 62 27C62 37 58 42 55 47C52 53 47 58 44 63C42 68 42 74 44 79C48 88 58 98 75 98C79 98 82 95 82 91C82 87 79 84 75 84C65 84 59 80 56 75C53 70 53 63 56 58C62 48 72 41 72 27C72 15 62 5 50 5Z" fill="url(#logo-grad)"/>
+                        <defs>
+                            <linearGradient id="logo-grad" x1="18" y1="5" x2="82" y2="98" gradientUnits="userSpaceOnUse">
+                                <stop stop-color="#14b8a6"/>
+                                <stop offset="1" stop-color="#0e7490"/>
+                            </linearGradient>
+                        </defs>
+                    </svg>
+                </div>
+                <div class="logo-text">
+                    <span class="logo-title">Pearl & Teal</span>
+                    <span class="logo-subtitle">DENTAL CLINIC</span>
+                </div>
+            </a>
+
+            <!-- Desktop Nav Links -->
+            <nav class="nav-menu" id="nav-links">
+                <a href="#home" class="nav-item active-nav">Home</a>
+                <a href="#services" class="nav-item">Services</a>
+                <a href="#doctors" class="nav-item">Our Team</a>
+                <a href="#booking" class="nav-item">Booking</a>
+                <a href="#contact" class="nav-item">Contact</a>
+            </nav>
+
+            <div class="nav-actions">
+                <a href="#booking" class="btn btn-primary nav-cta">Book Appointment</a>
+                <button class="mobile-toggle" id="mobile-menu-btn" aria-label="Toggle Menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Navigation Menu -->
+        <div class="mobile-nav-panel" id="mobile-nav">
+            <a href="#home" class="mobile-nav-item">Home</a>
+            <a href="#services" class="mobile-nav-item">Services</a>
+            <a href="#doctors" class="mobile-nav-item">Our Team</a>
+            <a href="#booking" class="mobile-nav-item">Booking</a>
+            <a href="#contact" class="mobile-nav-item">Contact</a>
+            <a href="#booking" class="btn btn-primary mobile-cta-btn">Book Appointment</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section" id="home">
+        <div class="hero-glow-1"></div>
+        <div class="hero-glow-2"></div>
+        <div class="section-container hero-container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <i class="fa-solid fa-sparkles text-teal"></i>
+                    <span>Your Smile deserves the Absolute Best</span>
+                </div>
+                <h1 class="hero-title">Crafting Healthy, <span class="gradient-text">Radiant Smiles</span> for a Lifetime</h1>
+                <p class="hero-desc">Experience state-of-the-art biological dentistry designed with your comfort in mind. Our award-winning dental specialists blend luxury aesthetic medicine with clinical excellence.</p>
+                <div class="hero-buttons">
+                    <a href="#booking" class="btn btn-primary btn-lg">Schedule Your Visit <i class="fa-solid fa-arrow-right"></i></a>
+                    <a href="#services" class="btn btn-secondary btn-lg">Explore Services</a>
+                </div>
+                <!-- Mini Stats Grid -->
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-num">15k+</span>
+                        <span class="stat-label">Happy Patients</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <span class="stat-num">99.8%</span>
+                        <span class="stat-label">Satisfaction Rate</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <span class="stat-num">15+</span>
+                        <span class="stat-label">Years Excellence</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-image-wrapper">
+                <div class="hero-image-backdrop"></div>
+                <img src="assets/hero.png" alt="Pearl & Teal Dental Clinic Interior" class="hero-main-img">
+                <div class="floating-card rating-card">
+                    <div class="star-rating">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="rating-text">4.9/5 Rating on Google Reviews</p>
+                    <p class="rating-sub">Based on 1,850+ reviews</p>
+                </div>
+                <div class="floating-card schedule-card">
+                    <div class="schedule-icon">
+                        <i class="fa-solid fa-clock-rotate-left"></i>
+                    </div>
+                    <div>
+                        <p class="sched-title">Open Today</p>
+                        <p class="sched-time" id="hero-status-time">8:00 AM - 7:00 PM</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services-section" id="services">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-subtitle">Excellence in Dental Care</span>
+                <h2 class="section-title">Our Specialized Treatments</h2>
+                <p class="section-desc">We offer a full suite of state-of-the-art dental services from foundational hygiene treatments to full-mouth implant restorations.</p>
+            </div>
+
+            <!-- Service Cards Grid -->
+            <div class="services-grid">
+                <div class="service-card" data-service="preventive">
+                    <div class="service-icon-bg">
+                        <i class="fa-solid fa-tooth service-icon"></i>
+                    </div>
+                    <h3 class="service-name">Preventive Dentistry</h3>
+                    <p class="service-details">Precision cleanings, comprehensive biological scans, and enamel strengthening tailored to prevent cavities and maintain fresh, healthy teeth.</p>
+                    <div class="service-tags">
+                        <span>Cleanings</span>
+                        <span>Scans</span>
+                        <span>Fluoride</span>
+                    </div>
+                    <a href="#estimator" class="service-learn-btn" data-treatment="preventive">Estimate Cost <i class="fa-solid fa-calculator"></i></a>
+                </div>
+
+                <div class="service-card" data-service="cosmetic">
+                    <div class="service-icon-bg">
+                        <i class="fa-solid fa-wand-magic-sparkles service-icon"></i>
+                    </div>
+                    <h3 class="service-name">Cosmetic Dentistry</h3>
+                    <p class="service-details">Premium porcelain veneers, biological laser teeth whitening, and structural bonding designed to restore natural brilliance and balance.</p>
+                    <div class="service-tags">
+                        <span>Veneers</span>
+                        <span>Whitening</span>
+                        <span>Bonding</span>
+                    </div>
+                    <a href="#estimator" class="service-learn-btn" data-treatment="cosmetic">Estimate Cost <i class="fa-solid fa-calculator"></i></a>
+                </div>
+
+                <div class="service-card" data-service="orthodontics">
+                    <div class="service-icon-bg">
+                        <i class="fa-solid fa-circle-nodes service-icon"></i>
+                    </div>
+                    <h3 class="service-name">Orthodontics & Invisalign</h3>
+                    <p class="service-details">Clear, digital-tracked aligner solutions and high-comfort subtle brackets to align smiles and fix bites gracefully for all ages.</p>
+                    <div class="service-tags">
+                        <span>Invisalign</span>
+                        <span>Braces</span>
+                        <span>Aligners</span>
+                    </div>
+                    <a href="#estimator" class="service-learn-btn" data-treatment="orthodontics">Estimate Cost <i class="fa-solid fa-calculator"></i></a>
+                </div>
+
+                <div class="service-card" data-service="restorative">
+                    <div class="service-icon-bg">
+                        <i class="fa-solid fa-shield-halved service-icon"></i>
+                    </div>
+                    <h3 class="service-name">Implants & Restorative</h3>
+                    <p class="service-details">Premium medical-grade titanium or zirconia dental implants, root canal therapies, and porcelain crowns crafted to function flawlessly.</p>
+                    <div class="service-tags">
+                        <span>Implants</span>
+                        <span>Crowns</span>
+                        <span>Root Canals</span>
+                    </div>
+                    <a href="#estimator" class="service-learn-btn" data-treatment="restorative">Estimate Cost <i class="fa-solid fa-calculator"></i></a>
+                </div>
+            </div>
+
+            <!-- Cost and Duration Estimator Mini-App -->
+            <div class="estimator-container" id="estimator">
+                <div class="estimator-header">
+                    <div class="estimator-title-group">
+                        <i class="fa-solid fa-circle-info text-teal font-20"></i>
+                        <h3>Treatment Price & Duration Estimator</h3>
+                    </div>
+                    <p>Select a treatment and adjust options below to preview estimated pricing, timeline, and recovery time.</p>
+                </div>
+                <div class="estimator-body">
+                    <div class="estimator-inputs">
+                        <div class="form-group">
+                            <label class="input-label" for="calc-treatment">Select Treatment Type</label>
+                            <select id="calc-treatment" class="form-control">
+                                <option value="preventive" selected>Preventive Dentistry (Scaling & Polish)</option>
+                                <option value="whitening">Laser Whitening Treatment</option>
+                                <option value="veneers">Premium Porcelain Veneers (Per Tooth)</option>
+                                <option value="invisalign">Invisalign Custom Aligners</option>
+                                <option value="implant">Single Dental Implant (Crown Included)</option>
+                            </select>
+                        </div>
+                        <div class="form-group" id="teeth-quantity-container">
+                            <label class="input-label" for="calc-quantity">Quantity / Scale: <span id="quantity-display" class="bold text-teal">1 Tooth</span></label>
+                            <input type="range" id="calc-quantity" min="1" max="10" value="1" class="slider">
+                            <div class="slider-labels">
+                                <span>1</span>
+                                <span>5</span>
+                                <span>10</span>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label class="input-label">Insurance Coverage Level</label>
+                            <div class="radio-group">
+                                <label class="radio-label active-radio">
+                                    <input type="radio" name="calc-insurance" value="none" checked> None
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="calc-insurance" value="partial"> Basic (30%)
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="calc-insurance" value="premium"> Premium (70%)
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="estimator-results">
+                        <div class="results-card">
+                            <span class="results-label">Estimated Total Out-of-Pocket</span>
+                            <div class="results-price-wrapper">
+                                <span class="price-currency">$</span>
+                                <span class="price-number" id="calc-price-display">150</span>
+                                <span class="price-suffix">*</span>
+                            </div>
+                            <p class="results-disclaimer">*Actual quote provided upon dental exam.</p>
+                            <div class="divider-light"></div>
+                            <div class="stats-mini-grid">
+                                <div class="stat-mini">
+                                    <i class="fa-solid fa-clock text-teal"></i>
+                                    <div>
+                                        <p class="stat-mini-title">Duration</p>
+                                        <p class="stat-mini-val" id="calc-duration-display">45 - 60 Minutes</p>
+                                    </div>
+                                </div>
+                                <div class="stat-mini">
+                                    <i class="fa-solid fa-bed text-teal"></i>
+                                    <div>
+                                        <p class="stat-mini-title">Recovery</p>
+                                        <p class="stat-mini-val" id="calc-recovery-display">Immediate (0 Days)</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <button id="calculator-book-btn" class="btn btn-primary btn-block">Book This Treatment Now</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Doctors Section -->
+    <section class="doctors-section" id="doctors">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-subtitle">Meet Our Experts</span>
+                <h2 class="section-title">The World-Class Medical Team</h2>
+                <p class="section-desc">Our highly credentials clinical specialists combine Ivy League training with compassionate, patient-first dental care.</p>
+            </div>
+
+            <!-- Doctor Cards Grid -->
+            <div class="doctors-grid">
+                <!-- Doctor 1 -->
+                <div class="doctor-card" data-doctor-id="sarah">
+                    <div class="doctor-image-container">
+                        <img src="assets/doctor-sarah.png" alt="Dr. Sarah Jenkins" class="doctor-image">
+                        <div class="doctor-overlay">
+                            <button class="btn btn-glass view-bio-btn" data-doctor="sarah">View Full Bio & Credentials</button>
+                        </div>
+                    </div>
+                    <div class="doctor-info">
+                        <div class="doctor-header-info">
+                            <span class="doctor-role">Lead Orthodontist</span>
+                            <div class="doctor-rating">
+                                <i class="fa-solid fa-star text-gold"></i>
+                                <span>4.9 (420 reviews)</span>
+                            </div>
+                        </div>
+                        <h3 class="doctor-name">Dr. Sarah Jenkins, DDS</h3>
+                        <p class="doctor-tagline">12+ Years transforming alignments with precision digital mapping and comfortable braces.</p>
+                        <div class="doctor-credentials">
+                            <span>Columbia Dentistry</span>
+                            <span>Invisalign Platinum Pro</span>
+                        </div>
+                        <button class="btn btn-secondary btn-block select-doctor-booking-btn" data-doctor="sarah">Schedule With Dr. Sarah</button>
+                    </div>
+                </div>
+
+                <!-- Doctor 2 -->
+                <div class="doctor-card" data-doctor-id="marcus">
+                    <div class="doctor-image-container">
+                        <img src="assets/doctor-marcus.png" alt="Dr. Marcus Vance" class="doctor-image">
+                        <div class="doctor-overlay">
+                            <button class="btn btn-glass view-bio-btn" data-doctor="marcus">View Full Bio & Credentials</button>
+                        </div>
+                    </div>
+                    <div class="doctor-info">
+                        <div class="doctor-header-info">
+                            <span class="doctor-role">Aesthetic Dental Specialist</span>
+                            <div class="doctor-rating">
+                                <i class="fa-solid fa-star text-gold"></i>
+                                <span>5.0 (310 reviews)</span>
+                            </div>
+                        </div>
+                        <h3 class="doctor-name">Dr. Marcus Vance, DMD</h3>
+                        <p class="doctor-tagline">Master of cosmetic veneer design, smile contouring, and advanced biological enamel whitening.</p>
+                        <div class="doctor-credentials">
+                            <span>UPenn Dental</span>
+                            <span>AACD Board Member</span>
+                        </div>
+                        <button class="btn btn-secondary btn-block select-doctor-booking-btn" data-doctor="marcus">Schedule With Dr. Marcus</button>
+                    </div>
+                </div>
+
+                <!-- Doctor 3 -->
+                <div class="doctor-card" data-doctor-id="elena">
+                    <div class="doctor-image-container">
+                        <img src="assets/doctor-elena.png" alt="Dr. Elena Rostova" class="doctor-image">
+                        <div class="doctor-overlay">
+                            <button class="btn btn-glass view-bio-btn" data-doctor="elena">View Full Bio & Credentials</button>
+                        </div>
+                    </div>
+                    <div class="doctor-info">
+                        <div class="doctor-header-info">
+                            <span class="doctor-role">Senior Implantologist</span>
+                            <div class="doctor-rating">
+                                <i class="fa-solid fa-star text-gold"></i>
+                                <span>4.8 (580 reviews)</span>
+                            </div>
+                        </div>
+                        <h3 class="doctor-name">Dr. Elena Rostova, PhD</h3>
+                        <p class="doctor-tagline">Specialized in minimally-invasive implant surgery, bone graftings, and anxiety-free dentistry.</p>
+                        <div class="doctor-credentials">
+                            <span>Harvard Medical School</span>
+                            <span>ICOI Master</span>
+                        </div>
+                        <button class="btn btn-secondary btn-block select-doctor-booking-btn" data-doctor="elena">Schedule With Dr. Elena</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Doctor Details Bio Modal -->
+    <div class="modal-overlay" id="bio-modal">
+        <div class="modal-card">
+            <button class="modal-close" id="close-bio-modal" aria-label="Close Modal">&times;</button>
+            <div class="modal-grid" id="modal-content-target">
+                <!-- Content gets dynamically populated by JS -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Appointment Booking Form Section (Wizard) -->
+    <section class="booking-section" id="booking">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-subtitle">Seamless Scheduling</span>
+                <h2 class="section-title">Schedule Your Visit In 60 Seconds</h2>
+                <p class="section-desc">Select your treatment, pick your specialist, pick your time slot, and confirm. Real-time availability, zero phone queues.</p>
+            </div>
+
+            <!-- Interactive Step Progress Bar -->
+            <div class="booking-wizard-card">
+                <div class="wizard-steps-header">
+                    <div class="wizard-step active-step" data-step="1">
+                        <span class="step-num">1</span>
+                        <span class="step-title">Treatment</span>
+                    </div>
+                    <div class="wizard-step-line"></div>
+                    <div class="wizard-step" data-step="2">
+                        <span class="step-num">2</span>
+                        <span class="step-title">Specialist</span>
+                    </div>
+                    <div class="wizard-step-line"></div>
+                    <div class="wizard-step" data-step="3">
+                        <span class="step-num">3</span>
+                        <span class="step-title">Schedule</span>
+                    </div>
+                    <div class="wizard-step-line"></div>
+                    <div class="wizard-step" data-step="4">
+                        <span class="step-num">4</span>
+                        <span class="step-title">Patient Info</span>
+                    </div>
+                </div>
+
+                <div class="wizard-content-wrapper">
+                    <!-- Step 1: Select Service -->
+                    <div class="wizard-panel active-panel" data-panel="1">
+                        <h4 class="panel-heading">What service are you booking?</h4>
+                        <div class="wizard-grid-options">
+                            <label class="wizard-option-card">
+                                <input type="radio" name="book-service" value="preventive" checked>
+                                <span class="option-content">
+                                    <i class="fa-solid fa-tooth font-24 text-teal"></i>
+                                    <span class="option-name">Preventive Dentistry</span>
+                                    <span class="option-sub">Checkups & Hygiene Cleanings</span>
+                                </span>
+                            </label>
+                            <label class="wizard-option-card">
+                                <input type="radio" name="book-service" value="cosmetic">
+                                <span class="option-content">
+                                    <i class="fa-solid fa-wand-magic-sparkles font-24 text-teal"></i>
+                                    <span class="option-name">Cosmetic Veneers/Whitening</span>
+                                    <span class="option-sub">Smile enhancement treatments</span>
+                                </span>
+                            </label>
+                            <label class="wizard-option-card">
+                                <input type="radio" name="book-service" value="orthodontics">
+                                <span class="option-content">
+                                    <i class="fa-solid fa-circle-nodes font-24 text-teal"></i>
+                                    <span class="option-name">Invisalign & Alignment</span>
+                                    <span class="option-sub">Aligners & Structural correction</span>
+                                </span>
+                            </label>
+                            <label class="wizard-option-card">
+                                <input type="radio" name="book-service" value="restorative">
+                                <span class="option-content">
+                                    <i class="fa-solid fa-shield-halved font-24 text-teal"></i>
+                                    <span class="option-name">Dental Implants / Surgery</span>
+                                    <span class="option-sub">Reconstructive crowns & implants</span>
+                                </span>
+                            </label>
+                        </div>
+                        <div class="wizard-nav-buttons justify-end">
+                            <button class="btn btn-primary wizard-next-btn">Next Step: Choose Dentist <i class="fa-solid fa-arrow-right"></i></button>
+                        </div>
+                    </div>
+
+                    <!-- Step 2: Choose Doctor -->
+                    <div class="wizard-panel" data-panel="2">
+                        <h4 class="panel-heading">Choose Your Doctor</h4>
+                        <div class="wizard-doctors-options">
+                            <label class="wizard-doc-card">
+                                <input type="radio" name="book-doctor" value="any" checked>
+                                <span class="doc-card-content">
+                                    <div class="doc-avatar-placeholder">
+                                        <i class="fa-solid fa-user-doctor font-24 text-teal"></i>
+                                    </div>
+                                    <div class="doc-details-group">
+                                        <span class="option-name">First Available Dentist</span>
+                                        <span class="option-sub">Ideal for rapid appointments & cleanings</span>
+                                    </div>
+                                </span>
+                            </label>
+                            <label class="wizard-doc-card">
+                                <input type="radio" name="book-doctor" value="sarah">
+                                <span class="doc-card-content">
+                                    <img src="assets/doctor-sarah.png" alt="Dr. Sarah" class="doc-avatar">
+                                    <div class="doc-details-group">
+                                        <span class="option-name">Dr. Sarah Jenkins</span>
+                                        <span class="option-sub">Lead Orthodontist & Invisalign Pro</span>
+                                    </div>
+                                </span>
+                            </label>
+                            <label class="wizard-doc-card">
+                                <input type="radio" name="book-doctor" value="marcus">
+                                <span class="doc-card-content">
+                                    <img src="assets/doctor-marcus.png" alt="Dr. Marcus" class="doc-avatar">
+                                    <div class="doc-details-group">
+                                        <span class="option-name">Dr. Marcus Vance</span>
+                                        <span class="option-sub">Aesthetic Veneers & Crown Expert</span>
+                                    </div>
+                                </span>
+                            </label>
+                            <label class="wizard-doc-card">
+                                <input type="radio" name="book-doctor" value="elena">
+                                <span class="doc-card-content">
+                                    <img src="assets/doctor-elena.png" alt="Dr. Elena" class="doc-avatar">
+                                    <div class="doc-details-group">
+                                        <span class="option-name">Dr. Elena Rostova</span>
+                                        <span class="option-sub">Senior Dental Surgeon & Implants</span>
+                                    </div>
+                                </span>
+                            </label>
+                        </div>
+                        <div class="wizard-nav-buttons">
+                            <button class="btn btn-secondary wizard-prev-btn"><i class="fa-solid fa-arrow-left"></i> Service</button>
+                            <button class="btn btn-primary wizard-next-btn">Next Step: Pick Schedule <i class="fa-solid fa-arrow-right"></i></button>
+                        </div>
+                    </div>
+
+                    <!-- Step 3: Interactive Date & Time Picker -->
+                    <div class="wizard-panel" data-panel="3">
+                        <h4 class="panel-heading">Select Date & Preferred Time</h4>
+                        <div class="calendar-booking-grid">
+                            <!-- Custom visual Calendar Days Selector -->
+                            <div class="calendar-days-wrapper">
+                                <p class="calendar-label">1. Choose Date</p>
+                                <div class="calendar-days-row" id="calendar-days-target">
+                                    <!-- Populated dynamically via JS showing today and 5 subsequent days -->
+                                </div>
+                            </div>
+                            <!-- Custom Time Slots Selector -->
+                            <div class="time-slots-wrapper">
+                                <p class="calendar-label">2. Select Available Slot (<span id="selected-date-label">Today</span>)</p>
+                                <div class="time-slots-grid" id="time-slots-target">
+                                    <!-- Populated dynamically via JS -->
+                                </div>
+                            </div>
+                        </div>
+                        <div class="wizard-nav-buttons">
+                            <button class="btn btn-secondary wizard-prev-btn"><i class="fa-solid fa-arrow-left"></i> Doctor</button>
+                            <button class="btn btn-primary wizard-next-btn" id="wizard-step3-next" disabled>Next Step: Patient Info <i class="fa-solid fa-arrow-right"></i></button>
+                        </div>
+                    </div>
+
+                    <!-- Step 4: Patient Info & Complete Booking -->
+                    <div class="wizard-panel" data-panel="4">
+                        <h4 class="panel-heading">Review & Patient Credentials</h4>
+                        <form id="wizard-form" novalidate>
+                            <div class="wizard-summary-banner">
+                                <div class="summary-item">
+                                    <span class="summary-label">Treatment</span>
+                                    <span class="summary-val" id="sum-treatment">Preventive Care</span>
+                                </div>
+                                <div class="summary-divider"></div>
+                                <div class="summary-item">
+                                    <span class="summary-label">Dentist</span>
+                                    <span class="summary-val" id="sum-doctor">First Available</span>
+                                </div>
+                                <div class="summary-divider"></div>
+                                <div class="summary-item">
+                                    <span class="summary-label">Date & Time</span>
+                                    <span class="summary-val text-teal" id="sum-schedule">Select slot first</span>
+                                </div>
+                            </div>
+
+                            <div class="wizard-form-grid">
+                                <div class="form-group">
+                                    <label class="input-label" for="booking-name">Full Patient Name <span class="required">*</span></label>
+                                    <input type="text" id="booking-name" class="form-control form-validated" placeholder="John Doe" required>
+                                    <span class="field-error-message" id="err-booking-name"></span>
+                                </div>
+                                <div class="form-group">
+                                    <label class="input-label" for="booking-phone">Phone Number <span class="required">*</span></label>
+                                    <input type="tel" id="booking-phone" class="form-control form-validated" placeholder="e.g. +1 555-019-9234" required>
+                                    <span class="field-error-message" id="err-booking-phone"></span>
+                                </div>
+                                <div class="form-group col-span-2">
+                                    <label class="input-label" for="booking-email">Email Address <span class="required">*</span></label>
+                                    <input type="email" id="booking-email" class="form-control form-validated" placeholder="johndoe@example.com" required>
+                                    <span class="field-error-message" id="err-booking-email"></span>
+                                </div>
+                                <div class="form-group col-span-2">
+                                    <label class="input-label" for="booking-notes">Special Concerns / Medical Notes (Optional)</label>
+                                    <textarea id="booking-notes" class="form-control" rows="3" placeholder="Please list any dental anxiety, medical conditions, or specific goals here..."></textarea>
+                                </div>
+                                <div class="form-group col-span-2">
+                                    <label class="checkbox-container">
+                                        <input type="checkbox" id="booking-consent" required>
+                                        <span class="checkbox-text">I consent to receiving appointment reminders and dental clinic correspondence under the Privacy Act.</span>
+                                    </label>
+                                    <span class="field-error-message" id="err-booking-consent"></span>
+                                </div>
+                            </div>
+
+                            <div class="wizard-nav-buttons">
+                                <button type="button" class="btn btn-secondary wizard-prev-btn"><i class="fa-solid fa-arrow-left"></i> Back to Schedule</button>
+                                <button type="submit" class="btn btn-primary wizard-submit-btn" id="confirm-booking-btn" disabled>Confirm & Book Appointment <i class="fa-solid fa-circle-check"></i></button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+
+                <!-- Success Overlay / Panel Inside Wizard -->
+                <div class="wizard-success-screen" id="booking-success-target">
+                    <!-- Loaded dynamically via JS upon correct submission -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Focus: Contact Section (Dynamic Forms) -->
+    <section class="contact-section" id="contact">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-subtitle">Get In Touch</span>
+                <h2 class="section-title">Reach Out to Pearl & Teal</h2>
+                <p class="section-desc">Have a question or a sudden dental emergency? Use our tailored contact options below to communicate directly with our patient team.</p>
+            </div>
+
+            <div class="contact-grid">
+                <!-- General Inquiry Contact Form Column -->
+                <div class="contact-card-form">
+                    <div class="form-card-header">
+                        <div class="form-header-badge">General Inquiries</div>
+                        <h3>Send a General Message</h3>
+                        <p>Our administrative desk typically responds in under 2 working hours.</p>
+                    </div>
+
+                    <form id="general-inquiry-form" novalidate>
+                        <div class="form-group">
+                            <label class="input-label" for="inquiry-name">Your Full Name <span class="required">*</span></label>
+                            <input type="text" id="inquiry-name" class="form-control form-validated" placeholder="Jane Doe" required minlength="3">
+                            <span class="field-error-message" id="err-inquiry-name"></span>
+                        </div>
+                        
+                        <div class="form-grid-2">
+                            <div class="form-group">
+                                <label class="input-label" for="inquiry-email">Email Address <span class="required">*</span></label>
+                                <input type="email" id="inquiry-email" class="form-control form-validated" placeholder="jane@example.com" required>
+                                <span class="field-error-message" id="err-inquiry-email"></span>
+                            </div>
+                            <div class="form-group">
+                                <label class="input-label" for="inquiry-phone">Phone Number</label>
+                                <input type="tel" id="inquiry-phone" class="form-control form-validated" placeholder="555-012-3456">
+                                <span class="field-error-message" id="err-inquiry-phone"></span>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="input-label" for="inquiry-subject">Subject Topic</label>
+                            <select id="inquiry-subject" class="form-control">
+                                <option value="general">General Clinic Question</option>
+                                <option value="pricing">Insurance & Treatment Costs</option>
+                                <option value="records">Medical Records Request</option>
+                                <option value="feedback">Patient Feedback</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="input-label" for="inquiry-message">Your Message / Question <span class="required">*</span></label>
+                            <textarea id="inquiry-message" class="form-control form-validated" rows="4" placeholder="How can our dental team assist you today?" required minlength="10"></textarea>
+                            <div class="textarea-character-counter"><span id="inquiry-char-count">0</span> / 500 characters</div>
+                            <span class="field-error-message" id="err-inquiry-message"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="checkbox-container">
+                                <input type="checkbox" id="inquiry-consent" required>
+                                <span class="checkbox-text">I acknowledge that this contact form transmits clinical inquiries securely.</span>
+                            </label>
+                            <span class="field-error-message" id="err-inquiry-consent"></span>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-block submit-loading-btn" id="inquiry-submit-btn" disabled>
+                            <span class="btn-text">Submit Message</span>
+                            <span class="btn-spinner"><i class="fa-solid fa-circle-notch fa-spin"></i></span>
+                        </button>
+                    </form>
+
+                    <!-- Success toast modal (embedded inside card for beauty) -->
+                    <div class="card-success-panel" id="inquiry-success-panel">
+                        <div class="success-panel-content">
+                            <div class="success-icon-badge">
+                                <i class="fa-solid fa-paper-plane animate-bounce"></i>
+                            </div>
+                            <h3>Message Sent Successfully!</h3>
+                            <p>Thank you, <span id="inquiry-success-name" class="bold">Patient</span>. Your question has been forwarded to our lead dental coordinator. We have sent a copy of your inquiry to <span id="inquiry-success-email" class="text-teal">email</span>.</p>
+                            <button id="inquiry-reset-btn" class="btn btn-secondary">Send Another Message</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Emergency Rapid Callback Form Column -->
+                <div class="contact-card-sidebar">
+                    <!-- Urgent callback card -->
+                    <div class="emergency-callback-card">
+                        <div class="emergency-accent-bar"></div>
+                        <div class="form-card-header">
+                            <div class="emergency-badge"><i class="fa-solid fa-triangle-exclamation"></i> URGENT ACTION</div>
+                            <h3>Dental Emergency? Get Callback</h3>
+                            <p>Toothache, dental injury, or chipped crown? Request a phone callback from our triage team in <strong>15 minutes or less</strong>.</p>
+                        </div>
+
+                        <form id="emergency-callback-form" novalidate>
+                            <div class="form-group">
+                                <label class="input-label" for="emergency-name">Patient's Name <span class="required">*</span></label>
+                                <input type="text" id="emergency-name" class="form-control form-validated" placeholder="John Doe" required>
+                                <span class="field-error-message" id="err-emergency-name"></span>
+                            </div>
+                            <div class="form-group">
+                                <label class="input-label" for="emergency-phone">Direct Mobile Number <span class="required">*</span></label>
+                                <input type="tel" id="emergency-phone" class="form-control form-validated" placeholder="555-010-0909" required>
+                                <span class="field-error-message" id="err-emergency-phone"></span>
+                            </div>
+                            <div class="form-group">
+                                <label class="input-label" for="emergency-severity">Pain / Severity Level</label>
+                                <div class="emergency-toggles">
+                                    <label class="severity-toggle">
+                                        <input type="radio" name="emergency-severity" value="low">
+                                        <span class="severity-box sev-low">Low</span>
+                                    </label>
+                                    <label class="severity-toggle">
+                                        <input type="radio" name="emergency-severity" value="moderate" checked>
+                                        <span class="severity-box sev-mod">Moderate</span>
+                                    </label>
+                                    <label class="severity-toggle">
+                                        <input type="radio" name="emergency-severity" value="severe">
+                                        <span class="severity-box sev-high">Acute Pain</span>
+                                    </label>
+                                </div>
+                            </div>
+                            <button type="submit" class="btn btn-danger btn-block submit-loading-btn" id="emergency-submit-btn" disabled>
+                                <span class="btn-text"><i class="fa-solid fa-phone-flip"></i> Request Triage Callback</span>
+                                <span class="btn-spinner"><i class="fa-solid fa-circle-notch fa-spin"></i></span>
+                            </button>
+                        </form>
+
+                        <!-- Emergency Countdown Clock display (shown after submission) -->
+                        <div class="emergency-countdown-screen" id="emergency-clock-panel">
+                            <div class="countdown-circle-container">
+                                <svg class="countdown-svg" viewBox="0 0 100 100">
+                                    <circle class="countdown-bg-circle" cx="50" cy="50" r="45"></circle>
+                                    <circle class="countdown-fill-circle" id="countdown-bar" cx="50" cy="50" r="45"></circle>
+                                </svg>
+                                <div class="countdown-number-target">
+                                    <span id="countdown-minutes">15</span>:<span id="countdown-seconds">00</span>
+                                </div>
+                            </div>
+                            <h4>Triage Active!</h4>
+                            <p class="emergency-desc-text">We are routing your request to <span id="assigned-triage-doctor" class="bold text-danger">Dr. Elena Rostova</span>'s team. Please keep your phone line open at <span id="callback-phone-display" class="bold text-white">phone</span>.</p>
+                            <button id="emergency-cancel-btn" class="btn btn-glass btn-block">Cancel Callback Request</button>
+                        </div>
+                    </div>
+
+                    <!-- Visual Clinic Hours & Details card -->
+                    <div class="clinic-details-card">
+                        <div class="details-status-row">
+                            <span class="status-indicator-light open-indicator" id="clinic-indicator-circle"></span>
+                            <span class="status-indicator-text" id="clinic-indicator-text">We Are Open Now</span>
+                        </div>
+                        <div class="divider-light"></div>
+                        <ul class="details-list">
+                            <li>
+                                <i class="fa-solid fa-location-dot text-teal"></i>
+                                <div>
+                                    <p class="detail-title">Our Address</p>
+                                    <p class="detail-desc">72 Ocean Breeze Plaza, Suite 400, Miami, FL 33139</p>
+                                </div>
+                            </li>
+                            <li>
+                                <i class="fa-solid fa-phone text-teal"></i>
+                                <div>
+                                    <p class="detail-title">Emergency Hotline</p>
+                                    <p class="detail-desc text-teal bold">+1 (800) PEARL-TEAL</p>
+                                </div>
+                            </li>
+                            <li>
+                                <i class="fa-solid fa-clock text-teal"></i>
+                                <div>
+                                    <p class="detail-title">Clinical Working Hours</p>
+                                    <p class="detail-desc">Mon - Fri: 8:00 AM - 7:00 PM</p>
+                                    <p class="detail-desc">Saturday: 9:00 AM - 4:00 PM</p>
+                                    <p class="detail-desc text-light">Sunday: Closed (Triage Line Active)</p>
+                                </div>
+                            </li>
+                        </ul>
+                        <div class="divider-light"></div>
+                        
+                        <!-- Simulated Interactive SVG Map -->
+                        <div class="clinic-map-placeholder">
+                            <div class="map-glow"></div>
+                            <svg class="map-svg" viewBox="0 0 300 150" xmlns="http://www.w3.org/2000/svg">
+                                <!-- Grid background -->
+                                <defs>
+                                    <pattern id="map-grid" width="20" height="20" patternUnits="userSpaceOnUse">
+                                        <path d="M 20 0 L 0 0 0 20" fill="none" stroke="rgba(20, 184, 166, 0.08)" stroke-width="1"/>
+                                    </pattern>
+                                </defs>
+                                <rect width="100%" height="100%" fill="url(#map-grid)"/>
+                                
+                                <!-- Decorative roads -->
+                                <path d="M -10 40 L 310 40" stroke="rgba(255,255,255,0.06)" stroke-width="14" fill="none"/>
+                                <path d="M -10 40 L 310 40" stroke="rgba(20, 184, 166, 0.15)" stroke-width="1" fill="none" stroke-dasharray="5,5"/>
+                                
+                                <path d="M 120 -10 L 120 160" stroke="rgba(255,255,255,0.06)" stroke-width="14" fill="none"/>
+                                <path d="M 120 -10 L 120 160" stroke="rgba(20, 184, 166, 0.15)" stroke-width="1" fill="none" stroke-dasharray="5,5"/>
+
+                                <path d="M 240 -10 L 240 160" stroke="rgba(255,255,255,0.06)" stroke-width="10" fill="none"/>
+                                
+                                <!-- Styled Shoreline / Ocean backdrop -->
+                                <path d="M -10 130 Q 80 120 180 140 T 310 130" stroke="rgba(20, 184, 166, 0.2)" stroke-width="2" fill="none"/>
+                                <text x="10" y="145" fill="rgba(20, 184, 166, 0.4)" font-size="9" font-family="Outfit" letter-spacing="1">BISCAYNE BAY</text>
+                                
+                                <!-- Blocks -->
+                                <rect x="20" y="10" width="80" height="20" rx="3" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.05)"/>
+                                <rect x="20" y="55" width="80" height="50" rx="3" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.05)"/>
+                                <rect x="140" y="55" width="80" height="50" rx="3" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.05)"/>
+                                
+                                <!-- Clinic Point -->
+                                <g transform="translate(180, 80)" class="map-pin-pulse">
+                                    <circle cx="0" cy="0" r="15" fill="rgba(20, 184, 166, 0.2)" class="pulse-ring"></circle>
+                                    <circle cx="0" cy="0" r="6" fill="#14b8a6"></circle>
+                                    <path d="M 0 -18 L 8 -10 L -8 -10 Z" fill="#14b8a6" transform="translate(0, 4)"></path>
+                                    <!-- Clinic Pin details -->
+                                    <rect x="12" y="-20" width="90" height="30" rx="4" fill="#0f172a" stroke="#14b8a6" stroke-width="1"/>
+                                    <text x="18" y="-10" fill="#ffffff" font-size="8" font-family="Outfit" font-weight="600">Pearl & Teal</text>
+                                    <text x="18" y="2" fill="rgba(255,255,255,0.6)" font-size="6" font-family="Outfit">Ocean Plaza, Ste 400</text>
+                                </g>
+
+                                <text x="130" y="32" fill="rgba(255,255,255,0.3)" font-size="6" font-family="Outfit" letter-spacing="1">OCEAN DRIVE</text>
+                            </svg>
+                            <div class="map-controls-panel">
+                                <span>GPS: 25.7825° N, 80.1341° W</span>
+                                <button id="map-directions-btn" class="btn btn-glass btn-sm">Get Directions <i class="fa-solid fa-diamond-turn-right"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-subtitle">Got Questions?</span>
+                <h2 class="section-title">Frequently Asked Dental Questions</h2>
+                <p class="section-desc">Get quick answers regarding treatment pricing, insurance acceptances, and booking protocols.</p>
+            </div>
+
+            <div class="faq-wrapper">
+                <div class="faq-accordion">
+                    <button class="faq-toggle">
+                        <span>Do you accept dental insurance, and how does coverage work?</span>
+                        <i class="fa-solid fa-chevron-down faq-arrow"></i>
+                    </button>
+                    <div class="faq-content">
+                        <p>Yes! We are in-network with most major insurance carriers, including Delta Dental, Cigna, MetLife, and Aetna. Our administrative coordinators handle all claims processing for you. You can estimate your out-of-pocket costs using our integrated pricing estimator above, or contact our team directly for a full coverage breakdown.</p>
+                    </div>
+                </div>
+
+                <div class="faq-accordion">
+                    <button class="faq-toggle">
+                        <span>What should I expect during my very first visit?</span>
+                        <i class="fa-solid fa-chevron-down faq-arrow"></i>
+                    </button>
+                    <div class="faq-content">
+                        <p>Your first appointment is a comprehensive biological health consultation. It includes full-mouth ultra-low radiation digital 3D scans, a detailed oral cancer screening, periodontal evaluation, and a one-on-one consultation with your selected doctor to map out a personalized treatment plan.</p>
+                    </div>
+                </div>
+
+                <div class="faq-accordion">
+                    <button class="faq-toggle">
+                        <span>How does your 15-Minute Emergency Callback service work?</span>
+                        <i class="fa-solid fa-chevron-down faq-arrow"></i>
+                    </button>
+                    <div class="faq-content">
+                        <p>If you request an emergency triage callback through our form, an active notification triggers directly inside our clinic's central system. A clinical triage coordinator reviews your details, assigns a standby dentist (such as Dr. Elena Rostova), and phone calls you immediately within 15 minutes to assess the pain and book a priority same-day emergency chair slot.</p>
+                    </div>
+                </div>
+
+                <div class="faq-accordion">
+                    <button class="faq-toggle">
+                        <span>Do you offer sedation options for patients with dental anxiety?</span>
+                        <i class="fa-solid fa-chevron-down faq-arrow"></i>
+                    </button>
+                    <div class="faq-content">
+                        <p>Absolutely. We specialize in stress-free biological dentistry. We offer multiple tiers of comfort therapies including relaxing nitrous oxide gas, conscious oral sedation, and IV sedation supervised by a board-certified anesthesiologist for major restorative treatments.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer class="clinic-footer">
+        <div class="section-container footer-grid">
+            <div class="footer-brand">
+                <div class="footer-logo">
+                    <span class="logo-title text-white">Pearl & Teal</span>
+                    <span class="logo-subtitle">DENTAL CLINIC</span>
+                </div>
+                <p class="footer-brand-desc">Elite dental specialists dedicated to restorative longevity, elegant aesthetic dentistry, and comfortable dental care.</p>
+                <div class="social-links-row">
+                    <a href="#" class="social-bubble" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" class="social-bubble" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" class="social-bubble" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="#" class="social-bubble" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-links-col">
+                <h4 class="footer-col-title">Clinic Menu</h4>
+                <ul class="footer-links">
+                    <li><a href="#home">Home Base</a></li>
+                    <li><a href="#services">Our Specialized Services</a></li>
+                    <li><a href="#doctors">Meet the Medical Team</a></li>
+                    <li><a href="#booking">Online Booking Wizard</a></li>
+                    <li><a href="#contact">Contact & Triage</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-links-col">
+                <h4 class="footer-col-title">Treatments</h4>
+                <ul class="footer-links">
+                    <li><a href="#services" data-jump-treatment="preventive">Biological Hygiene</a></li>
+                    <li><a href="#services" data-jump-treatment="cosmetic">Laser Teeth Whitening</a></li>
+                    <li><a href="#services" data-jump-treatment="cosmetic">Porcelain Veneers</a></li>
+                    <li><a href="#services" data-jump-treatment="orthodontics">Invisalign Aligners</a></li>
+                    <li><a href="#services" data-jump-treatment="restorative">Zirconia Dental Implants</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-newsletter">
+                <h4 class="footer-col-title">Join Our Smile Club</h4>
+                <p class="newsletter-desc">Subscribe to receive monthly dental wellness advice, aesthetic care tips, and exclusive pricing packages.</p>
+                <form id="newsletter-form" class="newsletter-form-wrapper" novalidate>
+                    <input type="email" id="newsletter-email" class="form-control newsletter-input" placeholder="Your email address" required>
+                    <button type="submit" class="btn btn-primary btn-newsletter" aria-label="Subscribe"><i class="fa-solid fa-paper-plane"></i></button>
+                </form>
+                <span class="newsletter-status-message" id="newsletter-status"></span>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="section-container footer-bottom-wrapper">
+                <p>&copy; 2026 Pearl & Teal Dental Clinic. All Rights Reserved. Designed for Excellence.</p>
+                <div class="footer-legal-links">
+                    <a href="#">Privacy Policy</a>
+                    <span class="bullet-divider">&bull;</span>
+                    <a href="#">Terms of Clinical Service</a>
+                    <span class="bullet-divider">&bull;</span>
+                    <a href="#">HIPAA Compliance</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JS Core -->
+    <script src="app.js"></script>
+</body>
+</html>
